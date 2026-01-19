@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "scripts": [
+    {
+      "id": "rp_farm",
+      "title": "3,750 RP Loop",
+      "path": "Scripts/rp_farm/script.json",
+      "version": "0.0.1"
+    },
+    {
+      "id": "money_loop",
+      "title": "AFK Money Method",
+      "path": "Scripts/money_loop/script.json",
+      "version": "0.0.1"
+    }
+  ]
+}
