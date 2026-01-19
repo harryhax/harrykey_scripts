@@ -2,15 +2,20 @@
   "version": "0.0.1",
   "scripts": [
     {
+      "id": "keyboard_test",
+      "title": "Keyboard Test",
+      "path": "Scripts/KeyboardTest/index.json",
+      "version": "0.0.1"
+    }, {
       "id": "rp_farm",
       "title": "3,750 RP Loop",
-      "path": "Scripts/rp_farm/script.json",
+      "path": "Scripts/RPExploit3750/index.json",
       "version": "0.0.1"
     },
     {
-      "id": "money_loop",
+      "id": "mansion_workout",
       "title": "AFK Money Method",
-      "path": "Scripts/money_loop/script.json",
+      "path": "Scripts/Workout/index.json",
       "version": "0.0.1"
     }
   ]
