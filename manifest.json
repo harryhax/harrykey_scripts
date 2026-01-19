@@ -4,18 +4,18 @@
     {
       "id": "keyboard_test",
       "title": "Keyboard Test",
-      "path": "Scripts/KeyboardTest/index.json",
+      "path": "Scripts/KeyboardTest/",
       "version": "0.0.1"
     }, {
       "id": "rp_farm",
       "title": "3,750 RP Loop",
-      "path": "Scripts/RPExploit3750/index.json",
+      "path": "Scripts/RPExploit3750/",
       "version": "0.0.1"
     },
     {
       "id": "mansion_workout",
       "title": "AFK Money Method",
-      "path": "Scripts/Workout/index.json",
+      "path": "Scripts/Workout/",
       "version": "0.0.1"
     }
   ]
